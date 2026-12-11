@@ -1,16 +1,11 @@
 Hi, I’m Miles! Hope your day is going well, welcome to my Github.
 
-I am currently a graduate student at Carleton University completing a PhD in Data Science, Analytics, and Artificial Intelligence. 
+I am currently a graduate student at Carleton University completing a PhD in Data Science, Analytics, and Artificial Intelligence. I have a broad range of research interests spanning computer science, artificial intelligence, software development, and applied mathematics. My research usually contains one or more of the following.
 
-I have a broad set of intrest that lie within the following topics...
-
-A) Developing models, algorithms, and software based systems to advance discovery and solve problems in the sciences and industry
-
-B) Supervised and reinforcement learning, both applied, theoretical, and in multi-agent settings  
-
-C) High-performance and parallel computing for large-scale simulations, machine learning, and big data analytics
-
-D) Automated descision making and control 
+- Multi-Agent Reinforcement Learning, Multi-Agent Systems, and Game theory
+- Automated Decision Making and Control
+- High Performance and Parallel Computing
+- Development of algorithms, models, and software to solve interesting and challenging problems in science and industry.
 
 I'm open to project colaborations, feel free to reach out.
 
