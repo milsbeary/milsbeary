@@ -7,11 +7,8 @@ I am currently a graduate student at Carleton University completing a PhD in Dat
 - High Performance and Parallel Computing
 - Development of algorithms, models, and software to solve interesting and challenging problems in science and industry.
 
-I'm open to project colaborations, feel free to reach out.
+I'm open to project colaborations, feel free to reach out. You can reach me at my student email [here](mileskent@cmail.carleton.ca), or by messaging me on LinkedIn [here](https://www.linkedin.com/in/miles-kent-673b3a27a/). 
 
-You can reach me at my student email [here](mileskent@cmail.carleton.ca), or by messaging me on LinkedIn [here](https://www.linkedin.com/in/miles-kent-673b3a27a/). 
-
-Fun fact: I enjoy Weighlifting when I am not working or studying. I try to compete in two to three compititions a year. 
 
 <!---
 milsbeary/milsbeary is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
